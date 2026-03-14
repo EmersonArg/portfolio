@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marcelo Emanuel Martinez | Branding & Diseño</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+font-family:'Poppins',sans-serif;
+color:#e6f0ff;
+
+/* Gradient + subtle geometric texture */
+background:
+linear-gradient(135deg,#0b1d46,#07132a 60%,#020611),
+repeating-linear-gradient(60deg,rgba(255,255,255,0.03) 0px,rgba(255,255,255,0.03) 1px,transparent 1px,transparent 80px),
+repeating-linear-gradient(-60deg,rgba(255,255,255,0.02) 0px,rgba(255,255,255,0.02) 1px,transparent 1px,transparent 120px);
+min-height:100vh;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+min-height:100vh;
+}
+
+.hero-left{
+flex:1;
+}
+
+.hero-left h1{
+font-size:60px;
+line-height:1.05;
+margin-bottom:20px;
+letter-spacing:-1px;
+}
+
+.hero-left p{
+font-size:18px;
+max-width:520px;
+opacity:.85;
+margin-bottom:40px;
+}
+
+.hero-right{
+flex:1;
+text-align:right;
+}
+
+.hero-right img{
+width:440px;
+border-radius:14px;
+box-shadow:0 0 70px rgba(0,150,255,.35);
+}
+
+.buttons{
+display:flex;
+gap:20px;
+}
+
+/* New button style */
+.btn{
+display:flex;
+align-items:center;
+gap:10px;
+
+padding:14px 26px;
+
+border-radius:10px;
+
+text-decoration:none;
+font-weight:600;
+font-size:15px;
+
+color:white;
+
+background:linear-gradient(145deg,#0b5cff,#0839a7);
+
+border:1px solid rgba(255,255,255,0.15);
+
+box-shadow:
+0 0 12px rgba(0,140,255,.8),
+0 0 35px rgba(0,140,255,.35),
+inset 0 1px 3px rgba(255,255,255,.25);
+
+backdrop-filter:blur(6px);
+
+transition:.25s;
+}
+
+.btn i{
+font-size:18px;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:
+0 0 18px rgba(0,160,255,1),
+0 0 45px rgba(0,160,255,.5);
+}
+
+.section{
+padding:100px 0;
+}
+
+.section h2{
+font-size:40px;
+margin-bottom:40px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.card{
+background:linear-gradient(160deg,#0c1e46,#091735);
+
+padding:30px;
+
+border-radius:12px;
+
+border:1px solid rgba(0,140,255,.25);
+
+box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+transition:.25s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:
+0 0 20px rgba(0,140,255,.35),
+0 15px 40px rgba(0,0,0,.5);
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.card p{
+font-size:14px;
+opacity:.85;
+}
+
+.footer{
+text-align:center;
+padding:40px;
+opacity:.6;
+}
+
+@media(max-width:900px){
+.hero{
+flex-direction:column;
+text-align:center;
+padding-top:80px;
+}
+
+.hero-right{
+margin-top:40px;
+text-align:center;
+}
+
+.hero-right img{
+width:300px;
+}
+
+.buttons{
+justify-content:center;
+}
+
+.hero-left h1{
+font-size:42px;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="container hero">
+
+<div class="hero-left">
+<h1>Marcelo Emanuel Martinez</h1>
+
+<p>
+Diseño de marcas, branding estratégico y piezas gráficas digitales pensadas para comunicar con claridad, personalidad y estilo.
+</p>
+
+<div class="buttons">
+<a class="btn" href="https://wa.me/541123589259" target="_blank">
+<i class="fab fa-whatsapp"></i>
+WhatsApp
+</a>
+
+<a class="btn" href="mailto:emanuelm.lp.tv@gmail.com">
+<i class="fas fa-envelope"></i>
+Email
+</a>
+</div>
+</div>
+
+<div class="hero-right">
+<img src="foto.jpg" alt="Marcelo Emanuel Martinez">
+</div>
+
+</div>
+
+<section class="section container">
+<h2>Casos de Branding</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Café Aurora</h3>
+<p>
+Creación hipotética de identidad de marca para una cadena de cafeterías urbanas. Diseño de logotipo, paleta cromática, packaging y comunicación visual.
+</p>
+</div>
+
+<div class="card">
+<h3>Nova Fitness</h3>
+<p>
+Branding conceptual para un gimnasio premium. Desarrollo de identidad visual, aplicaciones en redes sociales y señalética del espacio.
+</p>
+</div>
+
+<div class="card">
+<h3>Lumen Studio</h3>
+<p>
+Identidad visual moderna para estudio creativo. Construcción de sistema gráfico flexible para redes sociales y comunicación digital.
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="section container">
+<h2>Diseño Gráfico Digital</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Campaña Streaming</h3>
+<p>
+Serie de piezas gráficas para promoción de programa de streaming: banners, thumbnails y publicaciones para redes sociales.
+</p>
+</div>
+
+<div class="card">
+<h3>Flyers para Eventos</h3>
+<p>
+Diseño conceptual de flyers digitales para eventos musicales y culturales con estética moderna y alto impacto visual.
+</p>
+</div>
+
+<div class="card">
+<h3>Promoción Comercial</h3>
+<p>
+Sistema de flyers promocionales para marcas emergentes orientados a redes sociales y campañas publicitarias digitales.
+</p>
+</div>
+
+</div>
+</section>
+
+<div class="footer">
+© 2026 Marcelo Emanuel Martinez
+</div>
+
+</body>
+</html>
